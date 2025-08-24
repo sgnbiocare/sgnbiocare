@@ -70,7 +70,7 @@
 <body>
   <header>
     <h1>Welcome to SGN BioCare</h1>
-    <p>Innovative Health Solutions for the Future</p>
+    <p>Innovative Health Solutions for the Future."Trusted Care,Complete Health."</p>
   </header>
 
   <nav>
@@ -82,7 +82,7 @@
   <div class="container">
     <section id="about">
       <h2>About Us</h2>
-      <p>SGN BioCare is committed to providing high-quality pharmaceutical and healthcare products that improve lives. With cutting-edge research and passionate professionals, we are redefining the boundaries of innovation in healthcare.</p>
+      <p>SGN BioCare is committed to providing high-quality pharmaceutical and healthcare products that improve lives. With cutting-edge research and passionate professionals, we are redefining the boundaries of innovation in healthcare. "Modern Medicine.Ancient Wisdom."w</p>
     </section>
 
     <section id="services" style="margin-top:40px;">
@@ -98,8 +98,8 @@
     <section id="contact" style="margin-top:40px;">
       <h2>Contact Us</h2>
       <p>Email: contact@sgnbiocare.com</p>
-      <p>Phone: +91 98765 43210</p>
-      <p>Location: Mumbai, India</p>
+      <p>Phone: +91 9784002275</p>
+      <p>Location: sri ganganagar, India</p>
     </section>
   </div>
 
@@ -108,3 +108,4 @@
   </footer>
 </body>
 </html>
+
